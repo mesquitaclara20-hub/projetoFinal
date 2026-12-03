@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Entre Cafés, uma cafeteria aconchegante para relaxar, aproveitar bons cafés e saborear deliciosas sobremesas.">
+
+    <title>Entre Cafés | Cafeteria</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header id="topo" class="cabecalho">
+
+    <nav class="menu">
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Cardápio</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+    <h1>Seu momento especial começa com um café!</h1>
+
+    <p>Na <strong>Entre Cafés</strong>, você encontra sabores deliciosos e um ambiente <em>aconchegante</em> para aproveitar.</p>
+
+    <a class="botao" href="#contato">Entre em contato</a>
+
+</section>
+
+<section id="sobre" class="secao">
+    <h2>Sobre nós</h2>
+
+    <p>A Entre Cafés é uma cafeteria criada para oferecer momentos especiais, com cafés saborosos e deliciosas sobremesas.</p>
+
+    <h3>Como funciona nosso atendimento?</h3>
+
+    <ol>
+        <li>O cliente escolhe seus produtos.</li>
+        <li>Realiza o pedido no balcão.</li>
+        <li>Preparamos tudo com carinho.</li>
+        <li>O cliente recebe seu pedido e aproveita.</li>
+    </ol>
+</section>
+
+<section id="servicos" class="secao secao-clara">
+    <h2>Nosso cardápio</h2>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="img/cappuccino.jpeg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Café cremoso com leite vaporizado e um toque de chocolate.</p>
+        </article>
+
+        <article class="card">
+            <img src="img/bolo.jpeg" alt="Fatia de bolo">
+            <h3>Bolo</h3>
+            <p>Uma deliciosa fatia de bolo, perfeita para acompanhar seu café.</p>
+        </article>
+
+        <article class="card">
+            <img src="img/brownie.jpeg" alt="Brownie de chocolate">
+            <h3>Brownie</h3>
+            <p>Doce de chocolate com textura macia por dentro e sabor irresistível.</p>
+        </article>
+
+        <article class="card">
+            <img src="img/cafe.png" alt="Xícara de café">
+            <h3>Café</h3>
+            <p>Café expresso preparado na hora, com aroma e sabor marcantes.</p>
+        </article>
+
+        <article class="card">
+            <img src="img/chocolateQuente.jpeg" alt="Chocolate quente">
+            <h3>Chocolate quente</h3>
+            <p>Bebida cremosa e quentinha, ideal para aproveitar momentos especiais.</p>
+        </article>
+
+        <article class="card">
+            <img src="img/milkShake.jpeg" alt="Milk-shake">
+            <h3>Milk shake</h3>
+            <p>Bebida gelada e cremosa, preparada com sorvete e leite, perfeita para refrescar seu dia.</p>
+        </article>
+
+    </div>
+</section>
+
+
+<section id="precos" class="secao">
+    <h2>Nossos preços</h2>
+
+    <table class="tabela">
+        <thead>
+            <tr>
+                <th>Item do cardápio</th>
+                <th>Tempo de preparo</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Cappuccino</td>
+                <td>7 minutos</td>
+                <td>R$ 10,00</td>
+            </tr>
+
+            <tr>
+                <td>Bolo</td>
+                <td>Imediato</td>
+                <td>R$ 9,00</td>
+            </tr>
+
+            <tr>
+                <td>Brownie</td>
+                <td>Imediato</td>
+                <td>R$ 8,00</td>
+            </tr>
+
+            <tr>
+                <td>Café</td>
+                <td>5 minutos</td>
+                <td>R$ 6,00</td>
+            </tr>
+
+            <tr>
+                <td>Chocolate quente</td>
+                <td>8 minutos</td>
+                <td>R$ 12,00</td>
+            </tr>
+
+            <tr>
+                <td>Milk-shake</td>
+                <td>10 minutos</td>
+                <td>R$ 14,00</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Preços sujeitos a alterações.</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section id="contato" class="secao secao-clara">
+    <h2>Entre em contato</h2>
+
+    <form class="formulario">
+
+        <fieldset>
+            <legend>Seus dados</legend>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha">
+        </fieldset>
+
+        <fieldset>
+            <legend>Seu pedido</legend>
+
+            <label for="produto">Escolha seu produto:</label>
+
+            <select id="produto" name="produto">
+                <option value="cappuccino">Cappuccino</option>
+                <option value="bolo">Bolo</option>
+                <option value="brownie">Brownie</option>
+                <option value="cafe">Café</option>
+                <option value="chocolate-quente">Chocolate quente</option> 
+                <option value="milk-shake">Milk-shake</option>
+            </select>
+
+            <p>Como prefere receber?</p>
+
+            <input type="radio" id="local" name="recebimento" value="local">
+            <label for="local">Consumir no local</label>
+
+            <input type="radio" id="retirada" name="recebimento" value="retirada">
+            <label for="retirada">Retirar no balcão</label>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem"></textarea>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+    </form>
+</section>
+
+</main>
+
+<footer class="rodape">
+    <p>&copy; 2026 Entre Cafés. Todos os direitos reservados.</p>
+
+    <p>Desenvolvido por: Clara</p>
+
+    <a href="mailto:mesquitaclara20@gmail.com">E-mail</a>
+
+    <a href="https://github.com/mesquitaclara20-hub" target="_blank">GitHub</a>
+
+    <a href="#topo">Voltar ao topo</a>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
